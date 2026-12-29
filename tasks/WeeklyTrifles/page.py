@@ -18,6 +18,9 @@ page_shikigami_collection.connect(
 )
 
 page_shikigami_share = Page(WeeklyTriflesAssets.I_WT_COLLECT_WECHAT)
+# 上游 PR #115：切页误触属性徽章进「属性一览」子页时，导航失败后点返回退出子页
+page_shikigami_share.add_enter_failure_hooks(GlobalGameAssets.I_UI_BACK_YELLOW)
+page_shikigami_collection.add_enter_failure_hooks(GlobalGameAssets.I_UI_BACK_YELLOW)
 page_shikigami_collection.connect(
     page_shikigami_share,
     WeeklyTriflesAssets.I_WT_SHARE,

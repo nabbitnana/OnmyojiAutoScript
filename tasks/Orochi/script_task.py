@@ -38,6 +38,10 @@ class ScriptTask(GeneralBattle, GeneralInvite, GeneralBuff, GeneralRoom, GameUi,
 
     def _close_orochi_soul_choice_popup(self) -> bool:
         """关闭八岐大蛇战斗结束后偶发出现的御魂自选活动界面。"""
+        # 周末「时运加成」御魂自选弹窗（上游 PR #118）：识别标题后点继续
+        if self.appear_then_click(self.I_TIME_LUCK, action=self.C_TIME_LUCK_CONTINUE, interval=1):
+            logger.info('Close weekend time-luck popup')
+            return True
         if not self.appear_then_click(self.I_GB_CLOSE_RED, interval=0.8):
             return False
         logger.info('Close Orochi soul-choice event popup after battle')
@@ -287,6 +291,8 @@ class ScriptTask(GeneralBattle, GeneralInvite, GeneralBuff, GeneralRoom, GameUi,
 
         while 1:
             self.screenshot()
+            if self._close_orochi_soul_choice_popup():
+                continue
             # 检查猫咪奖励
             if self.appear_then_click(self.I_PET_PRESENT, action=self.C_RANDOM_RIGHT, interval=1):
                 continue
@@ -301,6 +307,8 @@ class ScriptTask(GeneralBattle, GeneralInvite, GeneralBuff, GeneralRoom, GameUi,
             # 点击挑战
             while True:
                 self.screenshot()
+                if self._close_orochi_soul_choice_popup():
+                    continue
                 if self.appear_then_click(self.I_OROCHI_FIRE, interval=1):
                     pass
                 if not self.appear(self.I_OROCHI_FIRE):
