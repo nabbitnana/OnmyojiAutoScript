@@ -73,7 +73,7 @@ class ReplaceShikigami(BaseTask, ReplaceShikigamiAssets):
                 self.appear_then_click(self.I_RS_LEVEL_MAX, interval=0.5)
         logger.info('Unset all shikigami max lv')
 
-    def set_shikigami(self, shikigami_order: int = 7, stop_image: RuleImage = None):
+    def set_shikigami(self, shikigami_order: int = 7, stop_image: RuleImage | list[RuleImage] = None):
         """
         要求在式神育成的界面
         选择式神 1-7
@@ -94,6 +94,13 @@ class ReplaceShikigami(BaseTask, ReplaceShikigamiAssets):
         start_time = time.time()   # 记录起始时间
         click_interval_timer = Timer(1.5).start()  # 点击选择式神间隔
         clicked = False
+        if isinstance(stop_image, list):
+            appear_add_1 = self.appear(stop_image[0])  # 右侧
+            appear_add_2 = self.appear(stop_image[1])  # 左侧
+        else:
+            appear_add_1 = None
+            appear_add_2 = None
+
         while 1:
             # ——1. 先做超时检查——
             if time.time() - start_time > TIMEOUT_SEC:
@@ -103,10 +110,16 @@ class ReplaceShikigami(BaseTask, ReplaceShikigamiAssets):
             if click_interval_timer.reached_and_reset():
                 clicked = False
             self.screenshot()
+            if isinstance(stop_image, list):
+                # 两个寄养坑位都空时，任一空位标记变化即视为已放上
+                add_1 = self.appear(stop_image[0])
+                add_2 = self.appear(stop_image[1])
+                if appear_add_1 != add_1 or appear_add_2 != add_2:
+                    break
             if self.appear_then_click(self.I_U_CONFIRM_SMALL, interval=0.5):
                 clicked = False  # 点击了确认, 恢复选式神的操作
                 continue
-            if not self.appear(stop_image):
+            if not isinstance(stop_image, list) and not self.appear(stop_image):
                 break
             # 与下方点击第7个式神操作互斥, 防止确认按钮还没有出现被下方取消掉
             if not clicked and self.click(click_match, interval=1.5):
