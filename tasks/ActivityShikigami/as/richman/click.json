@@ -40,5 +40,11 @@
     "roiFront": "1102,208,153,327",
     "roiBack": "1102,208,153,327",
     "description": ""
+  },
+  {
+    "itemName": "rm_stage_auto",
+    "roiFront": "905,665,20,20",
+    "roiBack": "905,665,20,20",
+    "description": "绮想之夜自动开关（自动文字前灰色勾玉小圈中心）"
   }
 ]

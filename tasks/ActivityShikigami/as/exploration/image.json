@@ -22,8 +22,8 @@
   {
     "itemName": "event_fight_fight",
     "imageName": "exploration_event_fight_fight.png",
-    "roiFront": "1098,580,91,41",
-    "roiBack": "1037,532,220,175",
+    "roiFront": "1083,602,91,41",
+    "roiBack": "980,480,300,240",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",

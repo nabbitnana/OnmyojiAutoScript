@@ -111,7 +111,14 @@ class BaseAct(GameUi, GeneralBattle, SwitchSoul, BaseActivity, ActivityShikigami
         """
         if self._fire_tpl is not None and self._fire_tpl_key == action_type:
             return self._fire_tpl
-        x, y, w, h = (int(v) for v in self.O_FIRE.ocr(self.device.image))
+        # 按钮文案各期不同（「挑战」/「战斗」），双关键字依次引导。
+        x = y = w = h = 0
+        for keyword in ('挑战', '战斗'):
+            self.O_FIRE.keyword = keyword
+            x, y, w, h = (int(v) for v in self.O_FIRE.ocr(self.device.image))
+            if (x, y, w, h) != (0, 0, 0, 0):
+                break
+        self.O_FIRE.keyword = '挑战'
         if (x, y, w, h) == (0, 0, 0, 0):
             return None
         img_h, img_w = self.device.image.shape[:2]

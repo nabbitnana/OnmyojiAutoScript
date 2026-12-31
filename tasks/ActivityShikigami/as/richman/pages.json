@@ -28,5 +28,15 @@
     "method": "Template matching",
     "threshold": 0.8,
     "description": ""
+  },
+  {
+    "itemName": "rm_stage_check",
+    "imageName": "rm_stage_check.png",
+    "profile": "High",
+    "roiFront": "110,8,175,50",
+    "roiBack": "30,0,300,75",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜关卡页标题"
   }
 ]

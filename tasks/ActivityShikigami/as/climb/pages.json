@@ -2,8 +2,8 @@
   {
     "itemName": "to_battle_main",
     "imageName": "as_to_battle_main.png",
-    "roiFront": "299,294,24,56",
-    "roiBack": "179,146,265,255",
+    "roiFront": "120,321,35,65",
+    "roiBack": "79,120,421,420",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",

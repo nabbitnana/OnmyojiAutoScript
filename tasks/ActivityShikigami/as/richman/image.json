@@ -168,5 +168,115 @@
     "method": "Template matching",
     "threshold": 0.8,
     "description": ""
+  },
+  {
+    "itemName": "rm_stage_fight",
+    "imageName": "rm_stage_fight.png",
+    "profile": "High",
+    "roiFront": "1135,595,100,65",
+    "roiBack": "1095,560,165,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜关卡页战斗按钮"
+  },
+  {
+    "itemName": "rm_stage_challenge",
+    "imageName": "rm_stage_challenge.png",
+    "profile": "High",
+    "roiFront": "1125,595,100,65",
+    "roiBack": "1095,560,165,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜评审挑战按钮"
+  },
+  {
+    "itemName": "rm_stage_boss_title",
+    "imageName": "rm_stage_boss_title.png",
+    "profile": "High",
+    "roiFront": "915,75,260,65",
+    "roiBack": "860,40,380,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜评审挑战标题"
+  },
+  {
+    "itemName": "rm_stage_quiz",
+    "imageName": "rm_stage_quiz.png",
+    "profile": "High",
+    "roiFront": "1130,595,100,65",
+    "roiBack": "1095,560,165,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜事件页答题按钮"
+  },
+  {
+    "itemName": "rm_stage_quiz_title",
+    "imageName": "rm_stage_quiz_title.png",
+    "profile": "High",
+    "roiFront": "445,45,180,55",
+    "roiBack": "400,20,280,110",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "趣味问答标题"
+  },
+  {
+    "itemName": "rm_stage_quiz_confirm",
+    "imageName": "rm_stage_quiz_confirm.png",
+    "profile": "High",
+    "roiFront": "500,530,145,45",
+    "roiBack": "460,500,230,110",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "确认答案按钮"
+  },
+  {
+    "itemName": "rm_stage_draw",
+    "imageName": "rm_stage_draw.png",
+    "profile": "High",
+    "roiFront": "1130,595,100,65",
+    "roiBack": "1095,560,165,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜事件页绘制按钮"
+  },
+  {
+    "itemName": "rm_stage_draw_title",
+    "imageName": "rm_stage_draw_title.png",
+    "profile": "High",
+    "roiFront": "500,50,280,70",
+    "roiBack": "450,20,380,130",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绘制符文标题"
+  },
+  {
+    "itemName": "rm_stage_draw_finish",
+    "imageName": "rm_stage_draw_finish.png",
+    "profile": "High",
+    "roiFront": "1010,585,160,85",
+    "roiBack": "960,540,260,170",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绘制符文完成按钮"
+  },
+  {
+    "itemName": "rm_stage_draw_clear",
+    "imageName": "rm_stage_draw_clear.png",
+    "profile": "High",
+    "roiFront": "1035,475,80,90",
+    "roiBack": "990,430,200,200",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绘制符文清空按钮"
+  },
+  {
+    "itemName": "rm_stage_auto_off",
+    "imageName": "rm_stage_auto_off.png",
+    "profile": "High",
+    "roiFront": "897,657,36,36",
+    "roiBack": "780,580,500,140",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "description": "绮想之夜自动开关关状态勾玉小圈"
   }
 ]

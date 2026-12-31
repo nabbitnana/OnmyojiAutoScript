@@ -25,5 +25,50 @@
     "method": "Default",
     "keyword": "",
     "description": ""
+  },
+  {
+    "itemName": "rm_stage_experience",
+    "roiFront": "585,12,130,38",
+    "roiBack": "585,12,130,38",
+    "mode": "DigitCounter",
+    "method": "Default",
+    "keyword": "",
+    "description": "绮想之夜提升进度"
+  },
+  {
+    "itemName": "rm_stage_level",
+    "roiFront": "435,12,85,38",
+    "roiBack": "435,12,85,38",
+    "mode": "DigitCounter",
+    "method": "Default",
+    "keyword": "",
+    "description": "绮想之夜等级"
+  },
+  {
+    "itemName": "rm_stage_quiz_question",
+    "roiFront": "330,150,460,80",
+    "roiBack": "330,150,460,80",
+    "mode": "Single",
+    "method": "Default",
+    "keyword": "",
+    "description": "趣味问答题目"
+  },
+  {
+    "itemName": "rm_stage_quiz_option_1",
+    "roiFront": "350,300,420,65",
+    "roiBack": "350,300,420,65",
+    "mode": "Single",
+    "method": "Default",
+    "keyword": "",
+    "description": "趣味问答选项1"
+  },
+  {
+    "itemName": "rm_stage_quiz_option_2",
+    "roiFront": "350,415,420,65",
+    "roiBack": "350,415,420,65",
+    "mode": "Single",
+    "method": "Default",
+    "keyword": "",
+    "description": "趣味问答选项2"
   }
 ]

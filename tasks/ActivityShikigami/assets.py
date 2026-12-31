@@ -71,7 +71,7 @@ class ActivityShikigamiAssets:
 
 	# Image Rule Assets
 	# 进入爬塔主界面 
-	I_TO_BATTLE_MAIN = RuleImage(roi_front=(299,294,24,56), roi_back=(179,146,265,255), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_battle_main.png")
+	I_TO_BATTLE_MAIN = RuleImage(roi_front=(120,321,35,65), roi_back=(79, 120, 421, 420), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_battle_main.png")
 	# 进入首领战斗页面 
 	I_TO_BATTLE_BOSS = RuleImage(roi_front=(1011,333,26,51), roi_back=(885,196,271,292), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_battle_boss.png")
 	# 从爬塔主界面进入式神录 
@@ -96,7 +96,7 @@ class ActivityShikigamiAssets:
 	# 战斗事件 
 	I_EVENT_FIGHT = RuleImage(roi_front=(199,316,24,43), roi_back=(134,101,164,417), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exploration_event_fight.png")
 	# 战斗 
-	I_EVENT_FIGHT_FIGHT = RuleImage(roi_front=(1098,580,91,41), roi_back=(1037,532,220,175), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exploration_event_fight_fight.png")
+	I_EVENT_FIGHT_FIGHT = RuleImage(roi_front=(1083, 602, 91, 41), roi_back=(980, 480, 300, 240), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exploration_event_fight_fight.png")
 	# 开启宝箱 
 	I_EVENT_REWARD_OPEN = RuleImage(roi_front=(1050,558,96,44), roi_back=(1045,552,106,54), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exploration_event_reward_open.png")
 	#  
@@ -144,9 +144,9 @@ class ActivityShikigamiAssets:
 
 	# Image Rule Assets
 	# 探索入口 
-	I_TO_EXPLORATION = RuleImage(roi_front=(1016,200,78,46), roi_back=(933,126,324,307), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exp_to_exploration.png")
+	I_TO_EXPLORATION = RuleImage(roi_front=(695, 256, 78, 46), roi_back=(560, 120, 460, 380), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exp_to_exploration.png")
 	# 探索页面 
-	I_EXP_CHECK_EXPLORATION = RuleImage(roi_front=(140,18,128,31), roi_back=(72,0,247,71), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exp_check_exploration.png")
+	I_EXP_CHECK_EXPLORATION = RuleImage(roi_front=(155, 5, 128, 31), roi_back=(40, 0, 360, 80), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/exploration/exp_check_exploration.png")
 
 
 	# Click Rule Assets
@@ -223,11 +223,11 @@ class ActivityShikigamiAssets:
 
 	# Image Rule Assets
 	# 庭院进入活动 
-	I_MAIN_GOTO_ACT = RuleImage(roi_front=(1189,384,38,29), roi_back=(1164,134,83,393), threshold=0.7, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_main_goto_act.png")
+	I_MAIN_GOTO_ACT = RuleImage(roi_front=(1190,464,33,22), roi_back=(1060, 100, 220, 520), threshold=0.7, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_main_goto_act.png")
 	# 右上跳过按钮 
 	I_SKIP_BUTTON = RuleImage(roi_front=(1159,37,51,22), roi_back=(1141,27,86,43), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_skip_button.png")
 	# 活动主界面标志 
-	I_CHECK_BATTLE_MAIN = RuleImage(roi_front=(296,283,33,78), roi_back=(196,126,261,391), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_check_battle_main.png")
+	I_CHECK_BATTLE_MAIN = RuleImage(roi_front=(221, 272, 33, 78), roi_back=(100, 100, 400, 460), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_check_battle_main.png")
 	# 确认跳过 
 	I_CONFIRM_SKIP = RuleImage(roi_front=(707,442,137,38), roi_back=(656,397,231,124), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/page/as_confirm_skip.png")
 	# 活动签到附属页面关闭按钮 
@@ -295,6 +295,41 @@ class ActivityShikigamiAssets:
 	O_LEVEL_EXPERIENCE = RuleOcr(roi=(939,17,106,39), area=(934,12,116,49), mode="DigitCounter", method="Default", keyword="", name="level_experience")
 	#  
 	O_LEVEL = RuleOcr(roi=(1099,19,64,35), area=(1099,19,64,35), mode="DigitCounter", method="Default", keyword="", name="level")
+	# 绮想之夜提升进度（顶部中间）
+	O_RM_STAGE_EXPERIENCE = RuleOcr(roi=(585,12,130,38), area=(585,12,130,38), mode="DigitCounter", method="Default", keyword="", name="rm_stage_experience")
+	# 绮想之夜等级（顶部中间）
+	O_RM_STAGE_LEVEL = RuleOcr(roi=(435,12,85,38), area=(435,12,85,38), mode="DigitCounter", method="Default", keyword="", name="rm_stage_level")
+	# 绮想之夜关卡页战斗按钮（roi_back 收紧，只圈右下按钮本身，不含左侧式神录等图标）
+	I_RM_STAGE_FIGHT = RuleImage(roi_front=(1135,595,100,65), roi_back=(1095,560,165,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_fight.png")
+	# 绮想之夜评审挑战按钮（与战斗按钮同位置靠文字区分，roi_back 同上收紧）
+	I_RM_STAGE_CHALLENGE = RuleImage(roi_front=(1125,595,100,65), roi_back=(1095,560,165,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_challenge.png")
+	# 绮想之夜评审挑战标题
+	I_RM_STAGE_BOSS_TITLE = RuleImage(roi_front=(915,75,260,65), roi_back=(860,40,380,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_boss_title.png")
+	# 绮想之夜事件页答题按钮（与战斗/挑战同位置靠文字区分，roi_back 同上收紧）
+	I_RM_STAGE_QUIZ = RuleImage(roi_front=(1130,595,100,65), roi_back=(1095,560,165,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_quiz.png")
+	# 趣味问答标题
+	I_RM_STAGE_QUIZ_TITLE = RuleImage(roi_front=(445,45,180,55), roi_back=(400,20,280,110), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_quiz_title.png")
+	# 确认答案按钮
+	I_RM_STAGE_QUIZ_CONFIRM = RuleImage(roi_front=(500,530,145,45), roi_back=(460,500,230,110), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_quiz_confirm.png")
+	# 趣味问答题目/选项 OCR（题库复用逢魔 Answer）
+	O_RM_STAGE_QUIZ_QUESTION = RuleOcr(roi=(330,150,460,80), area=(330,150,460,80), mode="Single", method="Default", keyword="", name="rm_stage_quiz_question")
+	O_RM_STAGE_QUIZ_OPTION_1 = RuleOcr(roi=(350,300,420,65), area=(350,300,420,65), mode="Single", method="Default", keyword="", name="rm_stage_quiz_option_1")
+	O_RM_STAGE_QUIZ_OPTION_2 = RuleOcr(roi=(350,415,420,65), area=(350,415,420,65), mode="Single", method="Default", keyword="", name="rm_stage_quiz_option_2")
+	C_RM_STAGE_QUIZ_OPTION_1 = RuleClick(roi_front=(510,300,100,65), roi_back=(510,300,100,65), name="rm_stage_quiz_option_1")
+	C_RM_STAGE_QUIZ_OPTION_2 = RuleClick(roi_front=(510,415,100,65), roi_back=(510,415,100,65), name="rm_stage_quiz_option_2")
+	# 确认答案只点按钮中心小区域：整图 roi 随机点会落到右端装饰尖角点不中（2026-12-31 05 实跑 x639 未生效）
+	C_RM_STAGE_QUIZ_CONFIRM = RuleClick(roi_front=(545,538,55,30), roi_back=(545,538,55,30), name="rm_stage_quiz_confirm_click")
+	# 绮想之夜事件页绘制按钮（与战斗/挑战/答题同位置靠文字区分，roi_back 同上收紧）
+	I_RM_STAGE_DRAW = RuleImage(roi_front=(1130,595,100,65), roi_back=(1095,560,165,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_draw.png")
+	# 绘制符文标题
+	I_RM_STAGE_DRAW_TITLE = RuleImage(roi_front=(500,50,280,70), roi_back=(450,20,380,130), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_draw_title.png")
+	# 绘制符文完成按钮
+	I_RM_STAGE_DRAW_FINISH = RuleImage(roi_front=(1010,585,160,85), roi_back=(960,540,260,170), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_draw_finish.png")
+	# 绘制符文清空按钮（描线失败重试一次）
+	I_RM_STAGE_DRAW_CLEAR = RuleImage(roi_front=(1035,475,80,90), roi_back=(990,430,200,200), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_draw_clear.png")
+	# 绮想之夜关卡页自动开关（关状态，自动文字前灰色勾玉小圈；开状态小圈亮蓝色靠像素亮度判断）
+	I_RM_STAGE_AUTO_OFF = RuleImage(roi_front=(897,657,36,36), roi_back=(780,580,500,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_auto_off.png")
+	C_RM_STAGE_AUTO = RuleClick(roi_front=(905,665,20,20), roi_back=(905,665,20,20), name="rm_stage_auto")
 
 
 	# Image Rule Assets
@@ -304,5 +339,7 @@ class ActivityShikigamiAssets:
 	I_CHECK_RM_MAIN = RuleImage(roi_front=(148,13,174,47), roi_back=(121,0,227,72), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_check_rm_main.png")
 	#  
 	I_CHECK_RM_RICHMAN = RuleImage(roi_front=(148,13,140,47), roi_back=(121,0,227,72), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_check_rm_richman.png")
+	# 绮想之夜关卡页标题（评审挑战页标题左移，roi_back 向左放宽）
+	I_RM_STAGE_CHECK = RuleImage(roi_front=(110,8,175,50), roi_back=(30,0,300,75), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/richman/rm_stage_check.png")
 
 

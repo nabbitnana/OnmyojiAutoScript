@@ -28,5 +28,12 @@ class ScriptTask(ExplorationAct, RichManAct, NormalClimbAct, FakeGodAct, BaseAct
             if self.time_limit_reached():
                 break
             method_name = ACTIVITY_METHOD_FIELDS[activity_name]
-            getattr(self, method_name)()
+            # 段返回 False 表示停整个活动任务（如绮想之夜关卡模式后
+            # 不进安可合战段），不再执行顺序里的后续段。
+            if getattr(self, method_name)() is False:
+                logger.warning(
+                    f'Activity segment {activity_name} requested stop, '
+                    'skip remaining segments'
+                )
+                break
         self.finish_activity_task()

@@ -1102,6 +1102,7 @@
   "ExperienceYoukai": "经验妖怪",
   "Nian": "年兽",
   "TalismanPass": "花合战",
+  "ResourceRecord": "资源记录",
   "DemonEncounter": "逢魔之时",
   "Pets": "小猫咪",
   "SoulsTidy": "御魂整理",
@@ -1506,5 +1507,13 @@
   "exploration_fight_config": "通用设置",
   "Success": "成功",
   "pb_mistery_imitate_enable": "净佛刹仿造与小怪红标",
-  "pb_mistery_imitate_enable_help": "开启后在净佛刹神秘之屿遇到仿造按钮时自动仿造「大妖威势」，并在混沌精英战与鏖战开局自动点击一次中间小怪红标；关闭则跳过仿造且不点击红标。"
+  "pb_mistery_imitate_enable_help": "开启后在净佛刹神秘之屿遇到仿造按钮时自动仿造「大妖威势」，并在混沌精英战与鏖战开局自动点击一次中间小怪红标；关闭则跳过仿造且不点击红标。",
+  "retry_window_from_first_retry": "重试窗口从第一次重试起算",
+  "retry_window_from_first_retry_help": "开启后道馆未开启的1小时重试窗口从第一次失败重试开始算;关闭则从设定时间起算",
+  "first_retry_time": "第一次重试时间",
+  "first_retry_time_help": "状态记录,不用配置",
+  "humanize_idle_enable": "拟人化走神停顿",
+  "humanize_idle_enable_help": "开启后每3到6分钟在点击前随机停顿5到15秒，模拟走神；高时效任务和结算、领奖、准备等按钮前不触发。",
+  "humanize_mouse_timing_enable": "拟人化鼠标节奏",
+  "humanize_mouse_timing_enable_help": "开启后桌面点击防同点连击、到达后短暂停顿、按压和滑动末端延时更像人手。"
 }

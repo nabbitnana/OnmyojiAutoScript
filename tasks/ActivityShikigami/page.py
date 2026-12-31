@@ -229,8 +229,15 @@ page_climb_ap100.connect(page_act, GlobalGameAssets.I_UI_BACK_YELLOW, key='climb
 page_climb_boss = Page(ActivityShikigamiAssets.I_CHECK_BATTLE_BOSS)
 page_climb_boss.connect(page_act, GlobalGameAssets.I_UI_BACK_YELLOW, key='climb_boss->activity')
 
-# 大富翁棋盘。
-page_rich_man = Page(ActivityShikigamiAssets.I_CHECK_RM_RICHMAN)
+# 大富翁棋盘；本期绮想之夜关卡页标题也认作大富翁页。
+# 优先级 60 高于探索页（50）：绮想之夜标题模板与探索页标题同图，避免抢判。
+page_rich_man = Page(
+    any_of(
+        ActivityShikigamiAssets.I_CHECK_RM_RICHMAN,
+        ActivityShikigamiAssets.I_RM_STAGE_CHECK,
+    ),
+    priority=60,
+)
 page_rich_man.connect(page_act, GlobalGameAssets.I_UI_BACK_YELLOW, key='rich_man->activity')
 
 # 伪神降临沿用旧素材作为占位；下次复刻时整体替换 fakegod 子目录。
