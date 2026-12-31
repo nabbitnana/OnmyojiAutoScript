@@ -376,7 +376,9 @@ async def sync_next_run(script_name: str, task: str, target_dt: str):
         return False
     config = mm.config_cache(script_name)
     target = datetime.strptime(target_dt, '%Y-%m-%d %H:%M:%S') if target_dt else None
-    config.task_delay(task=task, success=True, target=target)
+    # 显式指定 target_dt（如前端点「立即执行」）时不得被 server_update 改写到明天
+    # self 的 task_delay 参数名是 server（上游为 server_update）
+    config.task_delay(task=task, success=True, server=(target is None), target=target)
     config.get_next()
     script_process = mm.script_process.get(script_name)
     if script_process is not None:
